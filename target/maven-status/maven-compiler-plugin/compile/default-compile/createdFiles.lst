@@ -10,6 +10,7 @@ com/coursemanagement/model/User.class
 com/coursemanagement/controller/StudentEnrollmentServlet.class
 com/coursemanagement/controller/TestDBServlet.class
 com/coursemanagement/controller/TeacherDashboardServlet.class
+com/coursemanagement/controller/RegisterServlet.class
 com/coursemanagement/controller/LoginServlet.class
 com/coursemanagement/controller/AdminDashboardServlet.class
 com/coursemanagement/controller/LogoutServlet.class
